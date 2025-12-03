@@ -1,0 +1,14 @@
+<div id="voicevox-player" phx-hook="Voicex" class="flex flex-col">
+  <label for="text_input">話すテキスト</label>
+  <form>
+    <textarea id="text_input" name="text" phx-change="update_text" class="w-[400px]"></textarea>
+  </form>
+  <button
+    class="bg-b text-brand rounded-full px-2 font-medium leading-6 w-[400px] bg-orange-200 hover:bg-orange-300"
+    phx-click="speak"
+    phx-value-text={@text}
+    phx-value-speaker-id="1"
+  >
+    話す
+  </button>
+</div>
