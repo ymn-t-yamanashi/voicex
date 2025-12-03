@@ -3,8 +3,6 @@
 // VOICEVOX EngineのURL
 const VOICEVOX_URL = "http://localhost:50021"; 
 
-let Hooks = {}; // 既存のHooksオブジェクトに追加してください
-
 Voicex = {
     // ライフサイクルコールバック (要素がDOMに追加され、LiveViewと接続された時に実行)
     mounted() {
